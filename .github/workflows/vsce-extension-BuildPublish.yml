@@ -20,9 +20,9 @@ jobs:
       - uses: phips28/gh-action-bump-version@v11.0.7
         with:
           skip-tag:  'false'
-      env:
-        GITHUB_USER: ${{ inputs.github_user }}
-        GITHUB_EMAIL: ${{ inputs.github_email }}
+        env:
+          GITHUB_USER: ${{ inputs.github_user }}
+          GITHUB_EMAIL: ${{ inputs.github_email }}
       - run: npm install
       - uses: lannonbr/vsce-action@4.0.0
         with:
